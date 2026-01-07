@@ -1,0 +1,92 @@
+/* GENERAL */
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+/* HOME */
+.home {
+  position: fixed;
+  top: 40%;
+  left: 40%;
+}
+
+.home h1 {
+  font-size: 3rem;
+}
+
+.home button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* SEARCH BAR */
+.searchBar {
+  padding: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.searchBar input {
+  padding: 8px;
+}
+
+.searchBar button,
+.searchBar select {
+  padding: 8px;
+}
+
+/* MOVIE GRID */
+.movieList {
+  padding: 10vh;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/* MOVIE CARD */
+.card {
+  border: 2px solid white;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.card img {
+  width: 80%;
+  cursor: pointer;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+}
+
+.star {
+  width: 60px;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modalBackground {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,.7);
+}
+
+.modal {
+  position: fixed;
+  top: 20%;
+  left: 25%;
+  width: 50%;
+  background: purple;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.modal img {
+  width: 80%;
+}
